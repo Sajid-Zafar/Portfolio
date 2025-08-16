@@ -6,63 +6,90 @@ import { Badge } from '@/components/ui/badge';
 const Projects = () => {
   const projects = [
     {
-      title: 'E-Commerce Platform',
-      description: 'A full-featured e-commerce platform with payment integration, inventory management, and admin dashboard. Built with React, Node.js, and PostgreSQL.',
-      image: '🛒',
-      technologies: ['React', 'Node.js', 'PostgreSQL', 'Stripe', 'Tailwind CSS'],
+      title: 'Bill Quotation App',
+      description: 'A quotation management app that allows users to create quotations efficiently. Integrated with REST APIs, it enables real-time products handling and lets users generate downloadable PDF each quotation',
+      image: '📄',
+      technologies: ['React Native', 'NativeWind', 'Rest API', 'Expo'],
       liveUrl: '#',
       githubUrl: '#',
-      date: 'Jan 2024',
+      date: 'Jan 2025',
       featured: true
     },
     {
-      title: 'Social Media Dashboard',
-      description: 'Analytics dashboard for social media management with real-time data visualization and automated reporting features.',
-      image: '📊',
-      technologies: ['Vue.js', 'Express', 'MongoDB', 'Chart.js', 'Socket.io'],
+      title: 'School Management App ',
+      description: ' A mobile application for managing student data, attendance, classes, and reports, built to help school organize and streamline daily operations.',
+      image: '🏫',
+      technologies: ['React Native', 'Expo', 'NativeWind', 'Rest API', 'Firebase','Axios','Redux'],
       liveUrl: '#',
       githubUrl: '#',
-      date: 'Nov 2023',
+      date: 'June 2025',
       featured: true
     },
     {
-      title: 'Task Management App',
-      description: 'Collaborative task management application with team features, real-time updates, and project tracking capabilities.',
-      image: '✅',
-      technologies: ['React Native', 'Firebase', 'Redux', 'TypeScript'],
-      liveUrl: '#',
-      githubUrl: '#',
-      date: 'Sep 2023',
+      title: 'Sales Dashboard App ',
+      description: 'Visualizes sales data and trends in a clean, interactive interface, helping businesses track and analyze performance.',
+      
+      technologies: ['Android Studio', 'Rest API', 'XML', 'JAVA','Glide'],  
       featured: false
     },
     {
-      title: 'Weather Forecast API',
-      description: 'RESTful API service providing accurate weather forecasts with caching, rate limiting, and comprehensive documentation.',
-      image: '🌤️',
-      technologies: ['Python', 'FastAPI', 'Redis', 'Docker', 'AWS'],
-      liveUrl: '#',
-      githubUrl: '#',
-      date: 'Jul 2023',
+      title: 'Flight Search Sabre App',
+      description: 'Provides real-time flight data using Sabre APIs, allowing users to search & compare flight price.',
+          technologies: ['Android Studio', 'Rest API', 'XML', 'JAVA','Glide'],
       featured: false
     },
     {
-      title: 'Portfolio Website',
-      description: 'Responsive portfolio website with modern design, smooth animations, and optimized performance.',
-      image: '💼',
-      technologies: ['Next.js', 'Framer Motion', 'Tailwind CSS', 'Vercel'],
-      liveUrl: '#',
-      githubUrl: '#',
-      date: 'May 2023',
+      title: 'Quiz App',
+      description: 'An Android quiz application with Room database support, enabling users to attempt quizzes, track scores, and store progress locally.',
+      technologies: ['Android Studio', 'Room DB', 'SQL', 'JAVA'],
       featured: false
     },
     {
-      title: 'Chat Application',
-      description: 'Real-time chat application with file sharing, emoji support, and group messaging capabilities.',
-      image: '💬',
-      technologies: ['React', 'Socket.io', 'Node.js', 'MongoDB', 'AWS S3'],
-      liveUrl: '#',
-      githubUrl: '#',
-      date: 'Mar 2023',
+      title: 'Prayer App',
+      description: 'Displays prayer times and reminders with a clean and user-friendly interface.',    
+      technologies: ['React Native', 'Rest API', 'Expo'],
+      featured: false
+    },
+    {
+      title: 'Chatbot',
+      description: 'Conversational AI chatbot built using Llama API and LangChain for context-aware responses.',    
+      technologies: ['React Native', 'Llama API', 'Langchain','Fast API'],
+      featured: false
+    },
+    {
+      title: 'Banking App',
+      description: 'Banking App',    
+      technologies: ['Android Studio', 'SQL', 'JAVA'],
+      featured: false
+    },
+    , {
+      title: 'Final Year Project Coding Assistant',
+      description: 'Web & Mobile App that iteratively generates and improves code using LangChain, automating problem-solving and learning.',    
+      technologies: ['Python', 'Streamlit', 'Langchain','Fast API'],
+      featured: false
+    },
+     {
+      title: 'Hotel Booking EDA',
+      description: 'Performed exploratory data analysis on hotel booking datasets using Python and Pandas.',    
+      technologies: ['Python', 'Pandas', 'Numpy','Matplotlib'],
+      featured: false
+    },
+     {
+      title: 'Netflix Dashboard',
+      description: 'Interactive dashboard visualizing Netflix content trends, genres, and categories.',    
+      technologies: ['Tableau'],
+      featured: false
+    },
+     {
+      title: 'House Sales Dashboard',
+      description: 'Interactive dashboard of housing sales data to highlight pricing trends and market patterns..',    
+      technologies: ['Tableau'],
+      featured: false
+    },
+     {
+      title: 'Sales Dashboard',
+      description: 'Designed an interactive Excel dashboard for tracking and analyzing sales performance.',    
+      technologies: ['Excel','Pivot Tables', 'Charts'],
       featured: false
     }
   ];
@@ -76,7 +103,7 @@ const Projects = () => {
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">Featured Projects</h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            A showcase of my recent work and the technologies I'm passionate about
+            A showcase of my recent work and technologies I've been exploring.
           </p>
         </div>
 
@@ -116,19 +143,8 @@ const Projects = () => {
                 </div>
                 
                 <div className="flex gap-3">
-                  <Button 
-                    variant="default"
-                    className="hero-gradient text-white shadow-glow hover:shadow-strong transition-smooth flex-1"
-                  >
-                    <ExternalLink size={16} className="mr-2" />
-                    Live Demo
-                  </Button>
-                  <Button 
-                    variant="outline"
-                    className="border-primary text-primary hover:bg-primary hover:text-white transition-smooth"
-                  >
-                    <Github size={16} />
-                  </Button>
+                 
+                
                 </div>
               </div>
             </Card>
@@ -174,15 +190,7 @@ const Projects = () => {
                   )}
                 </div>
                 
-                <div className="flex gap-2">
-                  <Button size="sm" variant="outline" className="flex-1 text-xs">
-                    <ExternalLink size={14} className="mr-1" />
-                    Demo
-                  </Button>
-                  <Button size="sm" variant="outline" className="aspect-square p-0">
-                    <Github size={14} />
-                  </Button>
-                </div>
+                
               </Card>
             ))}
           </div>

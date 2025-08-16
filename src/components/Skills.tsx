@@ -6,40 +6,36 @@ const Skills = () => {
   const skillCategories = [
     {
       icon: <Code size={24} />,
-      title: 'Frontend Development',
-      skills: ['React', 'TypeScript', 'Next.js', 'Tailwind CSS', 'Vue.js', 'Angular'],
+      title: 'Mobile App Development',
+      skills: ['React Native', 'Android Studio', 'Expo'],
       color: 'from-blue-500 to-cyan-500'
     },
     {
       icon: <Server size={24} />,
-      title: 'Backend Development',
-      skills: ['Node.js', 'Express', 'Python', 'Django', 'PHP', 'Laravel'],
+      title: 'Data & Databases',
+      skills: ['SQL', 'Firebase', 'Pandas', 'NumPy', 'Matplotlib', 'Excel'],
       color: 'from-green-500 to-emerald-500'
     },
     {
       icon: <Database size={24} />,
-      title: 'Database & Cloud',
-      skills: ['PostgreSQL', 'MongoDB', 'AWS', 'Docker', 'Firebase', 'Supabase'],
+      title: 'Programming Languages',
+      skills: ['Python', 'Java', 'JavaScript', 'HTML/CSS', 'XML','Tailwind CSS'],
       color: 'from-purple-500 to-violet-500'
     },
     {
       icon: <Smartphone size={24} />,
-      title: 'Mobile Development',
-      skills: ['React Native', 'Flutter', 'iOS', 'Android', 'Expo', 'Ionic'],
+      title: 'Web & APIs',
+      skills: ['REST APIs', 'Glide', 'Fetch', 'Axios', 'JSON'],
       color: 'from-pink-500 to-rose-500'
     },
     {
       icon: <Palette size={24} />,
-      title: 'Design & Tools',
-      skills: ['Figma', 'Adobe XD', 'Photoshop', 'Git', 'Webpack', 'Vite'],
+      title: 'Tools & Visualization',
+      skills: ['VS Code', 'PyCharm', 'Jupyter Notebook', 'MS Office', 'Tableau', 'Power BI'],
       color: 'from-orange-500 to-amber-500'
     },
-    {
-      icon: <Globe size={24} />,
-      title: 'Web Technologies',
-      skills: ['HTML5', 'CSS3', 'JavaScript', 'REST APIs', 'GraphQL', 'WebSockets'],
-      color: 'from-indigo-500 to-blue-500'
-    }
+  
+  
   ];
 
   return (
@@ -48,7 +44,7 @@ const Skills = () => {
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">Skills & Expertise</h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            A comprehensive toolkit built through years of hands-on experience and continuous learning
+            A comprehensive toolkit with hands-on experience in mobile app development and data analysis, combined with continuous learning of modern technologies.
           </p>
         </div>
 
@@ -87,23 +83,18 @@ const Skills = () => {
             <div className="space-y-8">
               {[
                 {
-                  year: '2024 - Present',
-                  title: 'Senior Full-Stack Developer',
-                  company: 'Tech Innovation Inc.',
-                  description: 'Leading development of scalable web applications using React and Node.js'
+                  year: 'July 2024 - Feb 2025',
+                  title: 'App Developer',
+                  company: 'Ultimabyte Software House',
+                  description: 'Leading development of scalable android applications using React Native and Android Studio'
                 },
                 {
-                  year: '2022 - 2024',
-                  title: 'Full-Stack Developer',
-                  company: 'Digital Solutions Co.',
-                  description: 'Built and maintained multiple client projects with focus on performance optimization'
+                  year: 'May 2025 - Present',
+                  title: 'Software Developer' ,
+                  company: 'Self-Employed',
+                  description: 'Developing innovative mobile applications focusing on user experience and performance optimization.'
                 },
-                {
-                  year: '2020 - 2022',
-                  title: 'Frontend Developer',
-                  company: 'StartUp Studios',
-                  description: 'Developed responsive user interfaces and improved user experience metrics by 40%'
-                }
+                
               ].map((job, index) => (
                 <Card key={index} className="p-6 card-gradient shadow-soft hover:shadow-medium transition-smooth">
                   <div className="flex flex-col md:flex-row md:items-center gap-4">

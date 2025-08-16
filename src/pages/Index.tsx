@@ -17,7 +17,7 @@ const Index = () => {
       <footer className="bg-secondary/50 py-8 border-t border-border">
         <div className="container mx-auto px-4 text-center">
           <p className="text-muted-foreground">
-            © 2024 John Developer. Built with React, TypeScript, and Tailwind CSS.
+            © 2025 Sajid Zafar
           </p>
         </div>
       </footer>

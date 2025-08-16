@@ -35,19 +35,12 @@ const Contact = () => {
     {
       icon: <Mail size={20} />,
       title: 'Email',
-      content: 'john@developer.com',
-      href: 'mailto:john@developer.com'
-    },
-    {
-      icon: <Phone size={20} />,
-      title: 'Phone',
-      content: '+1 (555) 123-4567',
-      href: 'tel:+15551234567'
+      content: 'sajidzafar102@gmail.com',
     },
     {
       icon: <MapPin size={20} />,
       title: 'Location',
-      content: 'San Francisco, CA',
+      content: 'Sargodha, Pakistan',
       href: '#'
     }
   ];
@@ -56,20 +49,14 @@ const Contact = () => {
     {
       icon: <Github size={20} />,
       name: 'GitHub',
-      href: 'https://github.com',
+      href: 'https://github.com/Sajid-Zafar',
       color: 'hover:text-gray-800'
     },
     {
       icon: <Linkedin size={20} />,
       name: 'LinkedIn',
-      href: 'https://linkedin.com',
+      href: 'https://www.linkedin.com/in/sajidzafar/',
       color: 'hover:text-blue-600'
-    },
-    {
-      icon: <Twitter size={20} />,
-      name: 'Twitter',
-      href: 'https://twitter.com',
-      color: 'hover:text-blue-500'
     }
   ];
 

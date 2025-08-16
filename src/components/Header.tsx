@@ -34,10 +34,10 @@ const Header = () => {
         <div className="absolute inset-0 hero-gradient opacity-10"></div>
         <div className="container mx-auto px-4 text-center relative z-10">
           <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-            John Developer
+            Sajid Zafar
           </h1>
           <p className="text-xl md:text-2xl text-muted-foreground mb-8 max-w-2xl mx-auto">
-            Full-Stack Developer crafting exceptional digital experiences with modern technologies
+           Mobile App Developer & Data Analyst creating user-friendly applications and actionable data insights using modern technologies.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button 
