@@ -33,7 +33,7 @@ const Projects = () => {
       featured: false
     },
     {
-      title: 'Flight Search Sabre App',
+      title: 'Sabre Flight Search App',
       description: 'Provides real-time flight data using Sabre APIs, allowing users to search & compare flight price.',
           technologies: ['Android Studio', 'Rest API', 'XML', 'JAVA','Glide'],
       featured: false
@@ -58,7 +58,7 @@ const Projects = () => {
     },
     {
       title: 'Banking App',
-      description: 'Banking App',    
+      description: 'A secure banking simulation app with account management and SQL-based data handling.',    
       technologies: ['Android Studio', 'SQL', 'JAVA'],
       featured: false
     },
